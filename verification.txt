@@ -1,0 +1,3 @@
+84 purified pairs rounded in dimensions 2 through 8.
+Checked a singular noncommuting qutrit example and five lower-equality cases.
+Maximum numerical residual or bound violation: 2.050e-14.

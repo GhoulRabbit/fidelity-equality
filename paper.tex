@@ -1,0 +1,122 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Times New Roman}\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}\setlength{\parindent}{1.15em}\raggedbottom
+\setlength{\emergencystretch}{2em}
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\HH}{\mathcal H}
+\hypersetup{pdftitle={Equality and stability in the Fuchs--van de Graaf inequalities},pdfauthor={Zirun Nie}}
+\begin{document}
+\begin{center}
+{\fontsize{20bp}{24bp}\selectfont\bfseries Equality and stability in the\\ Fuchs--van de Graaf inequalities\par}
+\vspace{5pt}{\large Zirun Nie\par}Qiuzhen College, Tsinghua University\par
+6 December 2026 \quad Version 1.0
+\end{center}
+\noindent\textbf{Abstract.}
+We characterize equality in both Fuchs--van de Graaf inequalities for density operators of arbitrary rank on a separable Hilbert space. Upper equality at intermediate trace distance has a two-block normal form determined by the spectral subspaces of the state difference. The two states have the same off-diagonal block and exchange the weights of the diagonal blocks. Lower equality amounts to an identical summand and two orthogonal remainders. These tests extend the state-pair classification of Liu, Kanitschar, Arqand and Tan to singular states. We also construct a nearby upper-equality pair from every near-saturating pair, with a dimension-independent trace-distance bound.
+
+\section{Which mixed states behave like two pure states?}
+For density operators $\rho,\sigma$ write
+\[
+ t=T(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1,\qquad
+ f=f(\rho,\sigma)=\|\sqrt\rho\sqrt\sigma\|_1 .
+\]
+Here $f$ is root fidelity. The Fuchs--van de Graaf inequalities \cite{fvdg} read
+\[
+                         1-f\ \leq\ t\ \leq\ \sqrt{1-f^2}.
+\]
+Every pair of pure states attains the upper bound. Mixed states can attain it even when their kernels differ and their density operators fail to commute. How can one recognize all such pairs directly from the operators?
+
+Liu, Kanitschar, Arqand and Tan \cite[Thm.~2, Secs.~III.B and IV]{lkat} classified both equality sets for invertible states. They identified the general-rank extension as a question for future work and suggested considering optimal purifications. Chen and Zhu \cite{cz} subsequently analyzed fidelity-optimal measurements for singular states through operator pencils. Our question concerns the state pair itself. Its answer requires only the spectral subspaces of $\rho-\sigma$. Section~3 also makes the purification argument quantitative.
+
+\section{The two equality sets}
+Let $\Delta=\rho-\sigma$ and let $E_+,E_-,E_0$ be its positive, negative and zero spectral projections. Supports are closed subspaces. An operator block displayed on $E_+\HH\oplus E_-\HH$ is extended by zero on $E_0\HH$.
+
+\begin{theorem}\label{upper}
+Suppose $0<t<1$, and set $\alpha=(1+t)/2$, $\beta=(1-t)/2$. The upper bound is attained exactly when there are density operators $A,B$ on $E_+\HH,E_-\HH$, respectively, and an operator $C:E_-\HH\to E_+\HH$ such that
+\[
+ \rho=\begin{pmatrix}\alpha A&C\\ C^*&\beta B\end{pmatrix},
+ \qquad
+ \sigma=\begin{pmatrix}\beta A&C\\ C^*&\alpha B\end{pmatrix}.
+ \tag{1}
+\]
+In particular $A=\Delta_+/t$ and $B=\Delta_-/t$ on their supports. Equivalently, the states vanish on $E_0\HH$ and $\sigma=K\rho K$ with
+\[
+ K=\sqrt{\beta/\alpha}\,E_++\sqrt{\alpha/\beta}\,E_- .
+ \tag{2}
+\]
+At $t=0$ the states coincide. At $t=1$ their supports are orthogonal. Both endpoint classes attain the upper bound.
+\end{theorem}
+\begin{proof}
+We first use the common-weight decomposition underlying the angular transport formula \cite[Lem.~3]{flat}. It gives $\rho=\sum_j w_j P_{x_j}$ and $\sigma=\sum_j w_jP_{y_j}$ with $|\langle x_j,y_j\rangle|=f$ for every positive weight. Here $P_x$ projects onto a unit vector. The sums may be countable and converge in trace norm. Section~3 supplies a second proof using optimal purifications alone.
+
+Under upper equality, each $P_{x_j}-P_{y_j}$ has nonzero eigenvalues $t,-t$. Put $S=E_+-E_-$. The average of $\tr S(P_{x_j}-P_{y_j})$ equals $\tr S\Delta=2t$, and every summand is at most $2t$. Each therefore attains $2t$. Its positive unit eigenvector $u_j$ belongs to $E_+\HH$, and its negative unit eigenvector $v_j$ belongs to $E_-\HH$, since $-I\leq S\leq I$.
+
+In the basis $(u_j,v_j)$ the off-diagonal entries of the two pure projections coincide. If their first diagonal coordinates are $a,b$, then $a-b=t$ and their zero determinants give $a(1-a)=b(1-b)$. Hence $a+b=1$, giving $a=\alpha$, $b=\beta$. The two pure projections are supported on this plane. Averaging yields (1), with $A=\sum_j w_jP_{u_j}$ and $B=\sum_j w_jP_{v_j}$.
+
+Formula (1) gives (2) by multiplication. Conversely, (2) with the kernel condition fixes the diagonal ratios in (1), since the diagonal differences are $\Delta_+$ and $-\Delta_-$. The off-diagonal factor in the congruence is one. Finally,
+\[
+ f=\tr\sqrt{\sqrt\rho\,\sigma\sqrt\rho}
+   =\tr(\sqrt\rho K\sqrt\rho)=\tr(K\rho)=2\sqrt{\alpha\beta}.
+\]
+At the endpoints, $t=0$ is equality of states, while $t=1$ forces $\tr(E_+\rho)=1$ and $\tr(E_+\sigma)=0$. This proves the claims.
+\end{proof}
+
+For example, take $t=3/5$, $A=(1)$, $B=I_2/2$ and $C=(\sqrt{\alpha\beta/2},0)$. Both three-dimensional states have rank two. The $2\times2$ block coupling the first and second coordinates has determinant zero in each state, and its null line changes when $\alpha$ and $\beta$ are exchanged. Thus the states have different kernels. Equation (2) also shows that every finite-dimensional intermediate upper-equality pair has equal ranks, since $K$ is invertible on the joint support.
+
+\begin{theorem}
+The equality $t=1-f$ holds exactly when there is an orthogonal direct sum on which
+\[
+                 \rho=R\oplus P\oplus0,\qquad
+                 \sigma=R\oplus0\oplus Q
+\]
+with positive trace-class operators $R,P,Q$. Zero blocks and an unused common kernel are allowed.
+\end{theorem}
+\begin{proof}
+The Powers--Størmer inequality \cite{ps} yields
+\[
+ 1-t\leq\tr(\sqrt\rho\sqrt\sigma)\leq \|\sqrt\rho\sqrt\sigma\|_1=f .
+\]
+Equality forces $X=\sqrt\rho\sqrt\sigma$ to be positive. Indeed $\operatorname{Re}\tr X=\tr|X|$ forces the polar partial isometry of $X$ to fix every eigenvector of $|X|$ of positive eigenvalue, by equality in the bound on its real diagonal entries. Thus $X=X^*$, the square roots commute, and the compact positive operators admit a joint eigenbasis. For eigenvalues $p_i,q_i$, we have $1-t=\sum_i\min(p_i,q_i)$ and $f=\sum_i\sqrt{p_iq_i}$. Each term of the latter sum dominates the former. Equality occurs precisely when $p_i=q_i$ or $p_iq_i=0$ on every coordinate. This gives the decomposition and its converse.
+\end{proof}
+
+\section{Rounding a nearly extremal pair}
+\begin{theorem}
+Put $s=\sqrt{1-f^2}$. If $0<t\leq s$, there are states $\rho',\sigma'$ on the original space with the same root fidelity $f$ and $T(\rho',\sigma')=s$, satisfying
+\[
+     \max\{T(\rho,\rho'),T(\sigma,\sigma')\}
+                       \leq \sqrt{2(1-t/s)} .                    \tag{3}
+\]
+Allowing the fidelity to vary, the distance in this maximum metric to the set of upper-equality pairs is at most $2^{-1/4}(1-f^2-t^2)^{1/4}$ for all state pairs.
+\end{theorem}
+\begin{proof}
+Take purifications $X,Y$ with real overlap $f$ in a sufficiently large ancillary space, as in Uhlmann's theorem \cite{uhlmann}. In separable infinite dimension an extra countably infinite ancillary summand accommodates the defect spaces of the polar partial isometry. There are orthonormal $U,V$ with
+\[
+ X=aU+bV,\qquad Y=bU+aV,\qquad a=\sqrt{(1+s)/2},\quad b=\sqrt{(1-s)/2}.
+\]
+Indeed $2ab=f$ and the two pairs of vectors have the same Gram matrix. In particular $P_X-P_Y=s(P_U-P_V)$. Write $\Pi=E_+\otimes I$ and set
+\[
+ \ell_U=\|(I-\Pi)U\|^2,\qquad \ell_V=\|\Pi V\|^2 .
+\]
+Taking the expectation of $\Pi$ in the difference gives $t=s(1-\ell_U-\ell_V)$. Hence $\ell_U+\ell_V<1$ whenever $t>0$. Normalize $\Pi U$ and $(I-\Pi)V$ to obtain $U'$ and $V'$, then replace $U,V$ by $U',V'$ in the formulas for $X,Y$. The orthogonality of the two system sectors makes the reduced difference have trace distance exactly $s$. The new purifications have overlap $f$, so their reductions have root fidelity at least $f$ and, by the upper Fuchs--van de Graaf bound, at most $\sqrt{1-s^2}=f$.
+
+The squared norm change of $U$ is $2(1-\sqrt{1-\ell_U})\leq2\ell_U$, and the same estimate holds for $V$. Cauchy--Schwarz with $a^2+b^2=1$ bounds each purification's norm change by $\sqrt{2(\ell_U+\ell_V)}$. Trace distance decreases under partial trace and is bounded by vector norm distance for unit vectors. This gives (3).
+
+In the exact case $t=s$, use $S=E_+-E_-$ on the system. The identity $\tr S\Delta=2s$ gives $\langle U,(S\otimes I)U\rangle=1$ and $\langle V,(S\otimes I)V\rangle=-1$. Expanding $P_X,P_Y$ and taking partial traces gives (1) directly.
+
+Finally put $g=s^2-t^2$. The equal pair with both entries $(\rho+\sigma)/2$ has error $t/2$. Formula (3) gives error at most $\sqrt{2g}/s$. The smaller of $s/2$ and $\sqrt{2g}/s$ is at most their geometric mean $2^{-1/4}g^{1/4}$. Equal states are already extremal.
+\end{proof}
+
+\paragraph{Contributions.} Zirun Nie proposed reusing the paired-ensemble approach on published open questions. Astra derived the block test and the rounding argument, and assisted in writing and checking the proofs.
+\begin{thebibliography}{9}
+\bibitem{lkat} M. L. Liu, F. Kanitschar, A. Arqand and E. Y.-Z. Tan, Lipschitz continuity of quantum-classical conditional entropies with respect to angular distance and related properties, \emph{Phys. Rev. A} 107 (2023), 022426. \href{https://arxiv.org/abs/2210.04874v2}{arXiv:2210.04874v2}.
+\bibitem{cz} D. Chen and H. Zhu, Optimal quantum measurements with respect to the fidelity, Thm.~1 and App.~D. \href{https://arxiv.org/abs/2511.22487}{arXiv:2511.22487}.
+\bibitem{fvdg} C. A. Fuchs and J. van de Graaf, Cryptographic distinguishability measures for quantum-mechanical states, \emph{IEEE Trans. Inf. Theory} 45 (1999), 1216--1227. \href{https://arxiv.org/abs/quant-ph/9712042}{quant-ph/9712042}.
+\bibitem{ps} R. T. Powers and E. Størmer, Free states of the canonical anticommutation relations, \emph{Commun. Math. Phys.} 16 (1970), 1--33. \href{https://doi.org/10.1007/BF01645492}{doi:10.1007/BF01645492}.
+\bibitem{uhlmann} A. Uhlmann, The transition probability in the state space of a $*$-algebra, \emph{Rep. Math. Phys.} 9 (1976), 273--279. \href{https://doi.org/10.1016/0034-4877(76)90060-4}{doi:10.1016/0034-4877(76)90060-4}.
+\bibitem{flat} Z. Nie, The metricity threshold for quantum transport with the Fubini--Study cost, preprint, v1.1 (2026). \href{https://github.com/GhoulRabbit/quantum-angle-transport/tree/9a0cb41eb656319c644c742fca3d6596565fee6a}{Fixed version}.
+\end{thebibliography}
+\end{document}
