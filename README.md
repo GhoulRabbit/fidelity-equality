@@ -20,7 +20,7 @@ Liu、Kanitschar、Arqand 和 Tan 在定理 2 之后留下了奇异态问题。�
 
 The PDF gives the analytic proofs. The verification script checks finite examples. Lean formalization and external peer review are pending. [Script](verify.py) · [Recorded output](verification.txt).
 
-PDF SHA-256 d4ef649c9457ef9123aaa284531e2ee2aa3cd6f0c6dfae4dd54b223f84703ab9.
+PDF SHA-256 026c4aac2a9db33041b3af8e4750b8e8377f5af36125ae88662878ca714b1a75.
 
 ## Citation
 

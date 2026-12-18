@@ -1,19 +1,24 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math}
 \usepackage[hidelinks]{hyperref}
 \setmainfont{Times New Roman}\setmathfont{texgyretermes-math.otf}
-\setlength{\parskip}{6bp}\setlength{\parindent}{1.15em}\raggedbottom
 \setlength{\emergencystretch}{2em}
-\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \newtheorem{theorem}{Theorem}
 \newcommand{\tr}{\operatorname{tr}}\newcommand{\HH}{\mathcal H}
 \hypersetup{pdftitle={Equality and stability in the Fuchs--van de Graaf inequalities},pdfauthor={Zirun Nie}}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \begin{document}
 \begin{center}
-{\fontsize{20bp}{24bp}\selectfont\bfseries Equality and stability in the\\ Fuchs--van de Graaf inequalities\par}
-\vspace{5pt}{\large Zirun Nie\par}Qiuzhen College, Tsinghua University\par
-6 December 2026 \quad Version 1.0
+{\fontsize{19bp}{23bp}\selectfont\bfseries Equality and stability\\ in the Fuchs--van de Graaf inequalities\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 1.0, 6 December 2026
 \end{center}
 \noindent\textbf{Abstract.}
 We characterize equality in both Fuchs--van de Graaf inequalities for density operators of arbitrary rank on a separable Hilbert space. Upper equality at intermediate trace distance has a two-block normal form determined by the spectral subspaces of the state difference. The two states have the same off-diagonal block and exchange the weights of the diagonal blocks. Lower equality amounts to an identical summand and two orthogonal remainders. These tests extend the state-pair classification of Liu, Kanitschar, Arqand and Tan to singular states. We also construct a nearby upper-equality pair from every near-saturating pair, with a dimension-independent trace-distance bound.
@@ -110,7 +115,8 @@ In the exact case $t=s$, use $S=E_+-E_-$ on the system. The identity $\tr S\Delt
 Finally put $g=s^2-t^2$. The equal pair with both entries $(\rho+\sigma)/2$ has error $t/2$. Formula (3) gives error at most $\sqrt{2g}/s$. The smaller of $s/2$ and $\sqrt{2g}/s$ is at most their geometric mean $2^{-1/4}g^{1/4}$. Equal states are already extremal.
 \end{proof}
 
-\paragraph{Contributions.} Zirun Nie proposed reusing the paired-ensemble approach on published open questions. Astra derived the block test and the rounding argument, and assisted in writing and checking the proofs.
+\section*{Acknowledgment}
+Zirun Nie proposed reusing the paired-ensemble approach on published open questions. Astra derived the block test and the rounding argument, and assisted in writing and checking the proofs.
 \begin{thebibliography}{9}
 \bibitem{lkat} M. L. Liu, F. Kanitschar, A. Arqand and E. Y.-Z. Tan, Lipschitz continuity of quantum-classical conditional entropies with respect to angular distance and related properties, \emph{Phys. Rev. A} 107 (2023), 022426. \href{https://arxiv.org/abs/2210.04874v2}{arXiv:2210.04874v2}.
 \bibitem{cz} D. Chen and H. Zhu, Optimal quantum measurements with respect to the fidelity, Thm.~1 and App.~D. \href{https://arxiv.org/abs/2511.22487}{arXiv:2511.22487}.
