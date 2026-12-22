@@ -23,7 +23,7 @@
 \noindent\textbf{Abstract.}
 We characterize equality in both Fuchs--van de Graaf inequalities for density operators of arbitrary rank on a separable Hilbert space. Upper equality at intermediate trace distance has a two-block normal form determined by the spectral subspaces of the state difference. The two states have the same off-diagonal block and exchange the weights of the diagonal blocks. Lower equality amounts to an identical summand and two orthogonal remainders. These tests extend the state-pair classification of Liu, Kanitschar, Arqand and Tan to singular states. We also construct a nearby upper-equality pair from every near-saturating pair, with a dimension-independent trace-distance bound.
 
-\section{Which mixed states behave like two pure states?}
+\section{Extremal pairs of mixed states}
 For density operators $\rho,\sigma$ write
 \[
  t=T(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1,\qquad
@@ -88,7 +88,7 @@ The Powers--Størmer inequality \cite{ps} yields
 Equality forces $X=\sqrt\rho\sqrt\sigma$ to be positive. Indeed $\operatorname{Re}\tr X=\tr|X|$ forces the polar partial isometry of $X$ to fix every eigenvector of $|X|$ of positive eigenvalue, by equality in the bound on its real diagonal entries. Thus $X=X^*$, the square roots commute, and the compact positive operators admit a joint eigenbasis. For eigenvalues $p_i,q_i$, we have $1-t=\sum_i\min(p_i,q_i)$ and $f=\sum_i\sqrt{p_iq_i}$. Each term of the latter sum dominates the former. Equality occurs precisely when $p_i=q_i$ or $p_iq_i=0$ on every coordinate. This gives the decomposition and its converse.
 \end{proof}
 
-\section{Rounding a nearly extremal pair}
+\section{Approximation of nearly extremal pairs}
 \begin{theorem}
 Put $s=\sqrt{1-f^2}$. If $0<t\leq s$, there are states $\rho',\sigma'$ on the original space with the same root fidelity $f$ and $T(\rho',\sigma')=s$, satisfying
 \[
@@ -116,7 +116,8 @@ Finally put $g=s^2-t^2$. The equal pair with both entries $(\rho+\sigma)/2$ has 
 \end{proof}
 
 \section*{Acknowledgment}
-Zirun Nie proposed reusing the paired-ensemble approach on published open questions. Astra derived the block test and the rounding argument, and assisted in writing and checking the proofs.
+I proposed reusing the paired-ensemble approach on published open questions. Astra, an AI assistant from OpenAI, derived the block test and the rounding argument, and assisted in writing and checking the proofs.
+
 \begin{thebibliography}{9}
 \bibitem{lkat} M. L. Liu, F. Kanitschar, A. Arqand and E. Y.-Z. Tan, Lipschitz continuity of quantum-classical conditional entropies with respect to angular distance and related properties, \emph{Phys. Rev. A} 107 (2023), 022426. \href{https://arxiv.org/abs/2210.04874v2}{arXiv:2210.04874v2}.
 \bibitem{cz} D. Chen and H. Zhu, Optimal quantum measurements with respect to the fidelity, Thm.~1 and App.~D. \href{https://arxiv.org/abs/2511.22487}{arXiv:2511.22487}.
