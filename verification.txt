@@ -1,3 +1,5 @@
 84 purified pairs rounded in dimensions 2 through 8.
 Checked a singular noncommuting qutrit example and five lower-equality cases.
 Maximum numerical residual or bound violation: 2.050e-14.
+Lower-bound rounding tests (midpoint, orthogonal, three-block): 340 20 280
+Checked the exact qubit modulus and the qutrit obstruction.
